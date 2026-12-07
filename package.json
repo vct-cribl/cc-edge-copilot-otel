@@ -2,7 +2,7 @@
   "name": "cc-edge-copilot-otel",
   "version": "1.0.2",
   "minLogStreamVersion": "4.13.0",
-  "author": "VisiCore Tech - CriblPacks@VisiCoreTech.com",
+  "author": "The pack maintainers",
   "description": "Cribl Edge Pack that receives GitHub Copilot Chat native OpenTelemetry traces, metrics, and events via OTLP gRPC on port 4317, following OpenTelemetry GenAI Semantic Conventions.",
   "displayName": "GitHub Copilot Chat OTEL Pack For Edge",
   "tags": {
